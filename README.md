@@ -51,7 +51,7 @@ Then open http://127.0.0.1:8000.
 
 - **Prices** are stored as integers in the minor unit (sen/cents) to avoid float errors.
   Display currency is set in `config/ordering.php` (`ORDERING_CURRENCY`, default `฿` / Thai Baht).
-- **Timezone** defaults to `Asia/Kuala_Lumpur` (`APP_TIMEZONE` in `.env`). Open/close is computed
+- **Timezone** defaults to `Asia/Bangkok` (`APP_TIMEZONE` in `.env`). Open/close is computed
   in this timezone.
 - **Order numbers** are `ORD-YYYYMMDD-NNN`, generated server-side and reset daily.
 - **Order history is preserved**: `order_items` snapshots each item's name and price at order time,
